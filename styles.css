@@ -7,7 +7,9 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 100vh;
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 40px 0;
 }
 
 .container {
@@ -24,14 +26,9 @@ body {
 }
 
 #logo {
-    width: 15%;
+    width: 200px;
+    max-width: 60%;
     height: auto;
-}
-
-@media (max-width: 1500px) {
-    #logo {
-        width: 50%;
-    }
 }
 
 #socials {
@@ -41,17 +38,16 @@ body {
 }
 
 #socials li {
-    margin: 20px 0;
+    margin: 14px 0;
 }
 
 #socials li a {
     color: #000;
     text-decoration: none;
-    font-size: 30px;
-    transition: font-size 0.3s ease;
+    font-size: 20px;
+    transition: opacity 0.2s ease;
 }
 
 #socials li a:hover {
-    font-size: 35px;
-    opacity: 0.7;
+    opacity: 0.6;
 }
